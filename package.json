@@ -1,0 +1,26 @@
+{
+  "name": "aura-cafe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aura Speciality Coffee - نظام كاشير وحجوزات",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "vite build",
+    "start": "node server/index.js",
+    "dev:api": "node --watch server/index.js",
+    "dev:web": "vite"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "express": "^4.21.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
