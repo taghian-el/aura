@@ -1,18 +1,11 @@
-const PIN_KEY = 'aura_pin';
+
+let PIN = '';
 
 export function getPin() {
-  try {
-    return localStorage.getItem(PIN_KEY) || '';
-  } catch {
-    return '';
-  }
+  return PIN;
 }
 export function setPin(v) {
-  try {
-    localStorage.setItem(PIN_KEY, v);
-  } catch {
-    /* ignore */
-  }
+  PIN = String(v || '');
 }
 
 async function req(path, opts = {}) {
